@@ -1,5 +1,7 @@
 # PySpark Practice
 
+> **Moved:** this work now lives in [python-pyspark-learning/pyspark-practice](https://github.com/rahul21chavan/python-pyspark-learning/tree/main/pyspark-practice). This repository is archived.
+
 Notebooks from learning Apache Spark with PySpark.
 
 | Notebook | Topic |
